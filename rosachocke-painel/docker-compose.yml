@@ -7,7 +7,7 @@ services:
       APP_PORT: 3000
 
   server:
-    image: ghcr.io/farofad0ce/painel-rosa-chocke:1.0.0@sha256:3b59b1e893514df867d13ce393228bda8d0ec5f53d5e6eb08827053b92af9048
+    image: ghcr.io/farofad0ce/painel-rosa-chocke:1.1.0@sha256:b5a60fc6d96494fa2b0c20c77055a9dcf32d41ff8792e2367d90e338fd08105d
     restart: on-failure
     init: true
     user: "1000:1000"
