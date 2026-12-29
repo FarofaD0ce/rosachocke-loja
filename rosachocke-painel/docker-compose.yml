@@ -1,0 +1,18 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: rosachocke-painel_server_1
+      APP_PORT: 3000
+
+  server:
+    image: ghcr.io/farofad0ce/painel-rosa-chocke:1.0.0@sha256:3b59b1e893514df867d13ce393228bda8d0ec5f53d5e6eb08827053b92af9048
+    restart: on-failure
+    init: true
+    user: "1000:1000"
+    environment:
+      DADOS: /dados
+      PORTA: 3000
+    volumes:
+      - ${APP_DATA_DIR}/data:/dados

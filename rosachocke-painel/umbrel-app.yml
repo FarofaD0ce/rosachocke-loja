@@ -1,0 +1,31 @@
+manifestVersion: 1
+id: rosachocke-painel
+storage:
+  dataRoot: data
+category: finance
+name: Painel Rosa Chocke
+version: "1.0.0"
+tagline: Custos, preços, estoque e vendas da loja
+icon: https://raw.githubusercontent.com/FarofaD0ce/rosachocke-loja/main/icone.png
+description: >-
+  Painel da loja Rosa Chocke. Calcula o custo e o preço de cada modelo, controla o estoque de peças prontas e registra gastos e vendas.
+
+
+  Os dados ficam só neste Umbrel.
+releaseNotes: ""
+
+developer: Rosa Chocke
+website: https://github.com/FarofaD0ce/painel-rosa-chocke
+dependencies: []
+repo: https://github.com/FarofaD0ce/painel-rosa-chocke
+support: https://github.com/FarofaD0ce/painel-rosa-chocke/issues
+
+port: 3517
+gallery: []
+path: ""
+
+defaultUsername: ""
+defaultPassword: ""
+
+submitter: Rosa Chocke
+submission: https://github.com/FarofaD0ce/painel-rosa-chocke
