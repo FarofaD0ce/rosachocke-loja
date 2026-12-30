@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: finance
 name: Painel Rosa Chocke
-version: "1.6.0"
+version: "1.6.1"
 tagline: Custos, preços, estoque e vendas da loja
 icon: https://raw.githubusercontent.com/FarofaD0ce/rosachocke-loja/main/icone.png
 description: >-
@@ -12,7 +12,7 @@ description: >-
 
 
   Os dados ficam só neste Umbrel.
-releaseNotes: "Botão Venda ou encomenda, cores no cartão do modelo, Fiz peças mais simples para modelos com cores, atalho para anotar outra cor ou outro material e explicação sobre frete na Ajuda."
+releaseNotes: "Planilha mais completa e clara: aba Receitas, encomendas, estoque em valor, total pago e a pagar, colunas na largura certa e centavos iguais aos da tela."
 
 developer: Rosa Chocke
 website: https://github.com/FarofaD0ce/painel-rosa-chocke
