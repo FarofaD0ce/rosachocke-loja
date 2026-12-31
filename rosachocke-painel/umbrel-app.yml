@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: finance
 name: Painel Rosa Chocke
-version: "1.7.0"
+version: "1.8.0"
 tagline: Custos, preços, estoque e vendas da loja
 icon: https://raw.githubusercontent.com/FarofaD0ce/rosachocke-loja/main/icone.png
 description: >-
@@ -12,7 +12,7 @@ description: >-
 
 
   Os dados ficam só neste Umbrel.
-releaseNotes: "Top e calcinha contados separados, peça com nome completo, sugestão de estampas já usadas e mais vendidos no Resumo. Depois de atualizar, recarregue o painel em todos os aparelhos."
+releaseNotes: "Botões de desconto na venda (5, 10 e 15 por cento), com o desconto na lista de vendas e na planilha. Depois de atualizar, recarregue o painel em todos os aparelhos."
 
 developer: Rosa Chocke
 website: https://github.com/FarofaD0ce/painel-rosa-chocke
