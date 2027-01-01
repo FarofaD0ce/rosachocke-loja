@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: finance
 name: Painel Rosa Chocke
-version: "1.8.2"
+version: "1.8.3"
 tagline: Custos, preços, estoque e vendas da loja
 icon: https://raw.githubusercontent.com/FarofaD0ce/rosachocke-loja/main/icone.png
 description: >-
@@ -12,7 +12,7 @@ description: >-
 
 
   Os dados ficam só neste Umbrel.
-releaseNotes: "Correções: o modo de treino continua se a página recarregar; o valor de venda escrito à mão não se perde; modelo com encomenda pendente não pode ser apagado; e outros ajustes menores. Depois de atualizar, recarregue o painel em todos os aparelhos."
+releaseNotes: "Agora dá para marcar uma cor ou estampa como fora de linha: ela não aceita mais encomenda, e as peças prontas continuam à venda. Depois de atualizar, recarregue o painel em todos os aparelhos."
 
 developer: Rosa Chocke
 website: https://github.com/FarofaD0ce/painel-rosa-chocke
